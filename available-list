@@ -1,3 +1,5 @@
-ripencc|*|ipv4|*|91708|summary
+ripencc|*|ipv4|*|91710|summary
+ripencc||ipv4|91.235.204.0|1024||available
 ripencc||ipv4|185.91.127.0|256||available
+ripencc||ipv4|195.5.166.0|256||available
 ripencc||ipv4|217.197.108.0|1024||available
