@@ -1,12 +1,7 @@
-ripencc|*|ipv4|*|91718|summary
-ripencc||ipv4|91.203.106.0|256||available
-ripencc||ipv4|91.223.119.0|256||available
-ripencc||ipv4|91.228.186.0|512||available
-ripencc||ipv4|193.104.56.0|256||available
-ripencc||ipv4|193.228.1.0|256||available
-ripencc||ipv4|195.8.107.0|256||available
-ripencc||ipv4|195.14.98.0|512||available
+ripencc|*|ipv4|*|91728|summary
+ripencc||ipv4|84.38.240.0|4096||available
+ripencc||ipv4|91.193.52.0|1024||available
+ripencc||ipv4|91.229.180.0|256||available
+ripencc||ipv4|194.9.6.0|512||available
 ripencc||ipv4|195.88.208.0|512||available
-ripencc||ipv4|195.170.186.0|256||available
-ripencc||ipv4|195.182.16.0|256||available
 ripencc||ipv4|217.197.108.0|1024||available
