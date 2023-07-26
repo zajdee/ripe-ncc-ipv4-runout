@@ -4,14 +4,14 @@ This repository tracks the current status of IPv4 run-out in the RIPE region.
 # Current status
 - available prefix sizes (not always on the network bitmask boundary)
   - available blocks of consecutive 1024 addressess: 1
-  - available blocks of consecutive 256 addressess: 3
-- available (usable) addresses: 1792
+  - available blocks of consecutive 256 addressess: 1
+- available (usable) addresses: 1280
 - remaining address dust (unusable addresses, smaller than a /24): 0
-- count of LIRs: 23198
-- count of LIRs with at least one allocation: 22204
+- count of LIRs: 23195
+- count of LIRs with at least one allocation: 22206
 - count of LIRs with at least one allocation, without last /22 allocation: 3172
 - waiting list stats:
-  - LIRs in queue: 1034
+  - LIRs in queue: 1037
   - days that first LIR in queue has been waiting: 415
 
 # Notes
@@ -23,4 +23,4 @@ The address dust status was moved from `available` to `reserved` on 2019-10-11, 
 - [number-of-lirs](https://labs.ripe.net/statistics/number-of-lirs)
 - [waiting-list-stats](https://www.ripe.net/manage-ips-and-asns/ipv4/ipv4-waiting-list) ([json](https://www-static.ripe.net/dynamic/ipv4-waiting-list/stats.json))
 
-Generated at: 2023-07-26 00:30 CEST
+Generated at: 2023-07-27 00:30 CEST
